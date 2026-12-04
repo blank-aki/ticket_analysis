@@ -1,0 +1,5 @@
+from importlib.metadata import version
+
+for lib in ['pandas', 'numpy', 'matplotlib', 'seaborn',
+            'sqlalchemy', 'psycopg2-binary', 'phik']:
+    print(f'{lib}=={version(lib)}')
